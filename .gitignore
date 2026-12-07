@@ -1,0 +1,6 @@
+﻿results.csv
+group_results.csv
+__pycache__/
+*.pyc
+.env
+.venv/
